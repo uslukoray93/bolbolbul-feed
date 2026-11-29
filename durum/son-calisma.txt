@@ -1,3 +1,3 @@
-son_calisma: 2026-11-27 09:37:35 UTC
-urun_sayisi: 6056
+son_calisma: 2026-11-29 08:35:48 UTC
+urun_sayisi: 6125
 boyut: 14M
